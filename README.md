@@ -4,7 +4,7 @@ I am a marketing professional (MBA, Global Marketing Management) moving into dat
 
 Based in Chennai, India. Email: a-amisha@outlook.com
 
-**Portfolio site:** [amizingamy.github.io/Data-Analytics-Portfolio](https://amizingamy.github.io/Data-Analytics-Portfolio/) · **Resume:** [PDF](docs/Amisha_Agarwal_Resume.pdf)
+**Portfolio site:** [amizingamy.github.io/Data-Analytics-Portfolio](https://amizingamy.github.io/Data-Analytics-Portfolio/) · **Resume:** [PDF](docs/Amisha_Agarwal_Resume.pdf) · **Reels and posts:** [marketing portfolio](https://amizingamy.github.io/Data-Analytics-Portfolio/reels.html)
 
 ## Projects
 
